@@ -2,6 +2,10 @@
 
 Only about 1 in 170 transactions in this dataset is fraud. A model can get 99% accuracy by never flagging anything, so the real goal was catching fraud without flagging lots of normal purchases.
 
+![results after tuning](Results/Result%20After%20Tuning.png)
+
+Test results for the tuned Random Forest. Class 1 is fraud.
+
 ![dashboard](Interactive%20Dashboard.png)
 
 ## Results
